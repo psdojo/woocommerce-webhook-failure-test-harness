@@ -1,4 +1,4 @@
-# WooCommerce to HubSpot case study
+# WooCommerce webhook failure test harness
 
 This runner creates a disposable WooCommerce, MySQL, Redis, and middleware
 stack on one Azure VM with Docker Compose. It simulates webhook failures and
